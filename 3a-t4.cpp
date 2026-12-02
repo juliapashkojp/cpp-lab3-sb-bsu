@@ -6,6 +6,11 @@ int main() {
     cout << "Enter the amount of integers to sum: ";
     cin >> k;
 
+    if (k <= 0) {
+        cout << "The total sum of 0 integers is: 0" << endl;
+        return 0;
+    }
+
     do {
         cout << "Enter integer nr. " << i << ": ";
         cin >> number;
@@ -16,3 +21,4 @@ int main() {
     cout << "The total sum of " << k << " integers is: " << sum_k << endl;
     return 0;
 }
+
